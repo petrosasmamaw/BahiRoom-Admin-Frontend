@@ -1,11 +1,7 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-<<<<<<< HEAD
 const CLIENTAPI = "https://bahiroom-backend.onrender.com/api/client";
-=======
-const CLIENTAPI = "https://bahiroom-backend.onrender.com";
->>>>>>> 44b205ce8b6293f2d5dab19ac213ddd58e3c008d
 
 export const fetchClients = createAsyncThunk("clients/fetchClients", async () => {
     const response = await axios.get(CLIENTAPI);
